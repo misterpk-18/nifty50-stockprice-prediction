@@ -1,0 +1,32 @@
+{
+    "transformer": {
+        "test_mse": 2490797.5176060097,
+        "test_rmse": 1578.2260666983072,
+        "overall_mse": 592884.4240343936,
+        "overall_rmse": 769.9898856701909,
+        "test_slope_mse": 41173.981838066815,
+        "test_slope_rmse": 202.91373003832643,
+        "overall_slope_mse": 29206.08117898895,
+        "overall_slope_rmse": 170.89786768414913
+    },
+    "lstm": {
+        "test_mse": 269956.532758982,
+        "test_rmse": 519.5734142149519,
+        "overall_mse": 151103.15100347553,
+        "overall_rmse": 388.71988758420315,
+        "test_slope_mse": 41568.43510688092,
+        "test_slope_rmse": 203.8833860491848,
+        "overall_slope_mse": 29611.981271400182,
+        "overall_slope_rmse": 172.08132168076867
+    },
+    "arima": {
+        "test_mse": 333397.0619290494,
+        "test_rmse": 577.4054571348017,
+        "overall_mse": 33612.45269888227,
+        "overall_rmse": 183.33699217256256,
+        "test_slope_mse": 40156.00010220597,
+        "test_slope_rmse": 200.38962074470317,
+        "overall_slope_mse": 53869.077979138216,
+        "overall_slope_rmse": 232.09713048449828
+    }
+}
